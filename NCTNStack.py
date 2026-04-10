@@ -1,0 +1,12 @@
+Stack = ["0-Southern End of Trail","6.9-USFS 71","14.9-Albert Mountian",
+         "5.8-Rock Gap","3.7-Winding Stair Gap","5.8-Wayah Creast Picnic Area",
+         "4.1-Wayah Footpath","4.7-Burnington Gap","4.8-Tellico Gap",
+         "7.9-Nantahala Outdoor Center","1.7-Wright Gap","12.1-Stechoah Gap",
+         "7.8-Country Rd 1242","6.4-NC 28","1.7-Fontana Dam Visitor Center",
+         "39.5-Road Prong Trail","1.9-Newfound Gap","29.3-Chestnut Branch Trail",
+         "17.3-SR 1182 Max Patch Rd","0.3-Dirt Road","13.7-Garenflo Gap","6.6-NC 209",
+         "5.9-Tanyard Gap","30.2-Devil Fork Gap","0.5-Rector Laurel Rd",
+         "8.2-Sams Gap","13.4-Spivey Gap","11.1-River Rd","8.4-Indian Gap Grave","3.5-Beauty Spot Gap",
+         "8.4-Iron Mountian Gap","9.4-Hughes Gap","4.4-Toll House Gap","2.2-Carvers Gap",
+         "15.0-Bear Branch Rd","24.5-Dennis Cove Rd","8.6-US 321",
+         "4.4-Wilbur Dam Rd","16.2-TN 91","6.5-Low Gap","3.7-McQueens Gap","7.6-TNVA Border"]
